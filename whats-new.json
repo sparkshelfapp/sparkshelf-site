@@ -1,4 +1,21 @@
 {
+  "23": {
+    "en": [
+      "A simpler Premium page with one clear feature list",
+      "Sparky and AI skills are now separate cards",
+      "Your setup choices can be saved with your account when you are signed in"
+    ],
+    "fr": [
+      "Une page Premium plus simple, avec une liste claire des fonctions",
+      "Sparky et les compétences IA sont désormais séparés",
+      "Vos choix du premier lancement peuvent être enregistrés dans votre compte lorsque vous êtes connecté"
+    ],
+    "ar": [
+      "صفحة Premium أبسط مع قائمة واضحة بالميزات",
+      "أصبح Sparky ومهارات الذكاء الاصطناعي منفصلين",
+      "يمكن حفظ اختياراتك من الإعداد الأول في حسابك عند تسجيل الدخول"
+    ]
+  },
   "17": {
     "en": [
       "Meet Sparky: a Premium assistant that recaps your news and finds sources",
