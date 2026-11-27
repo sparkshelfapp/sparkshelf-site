@@ -3,13 +3,13 @@
 <title>Sparkshelf Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <h1>Sparkshelf Privacy Policy</h1>
-<p class="muted">Effective 15 November 2026 · App: Sparkshelf (com.sparkshelf.app) · Published by MedPro Labs · Contact: <a href="mailto:sparkshelfapp@gmail.com">sparkshelfapp@gmail.com</a></p>
+<p class="muted">Effective 27 November 2026 · App: Sparkshelf (com.sparkshelf.app) · Published by MedPro Labs · Contact: <a href="mailto:sparkshelfapp@gmail.com">sparkshelfapp@gmail.com</a></p>
 
-<div class="box"><strong>In short.</strong> Sparkshelf keeps your reading library on your phone. If you choose to sign in, a copy of your library details is stored in your private cloud account so it can sync between your devices. Article text is sent to our server only when you use the optional built-in AI (summaries, the AI tools and Sparky) or the optional built-in voice, which are part of Premium (section 3), and never for sync. If you use a key of your own for an AI service, your phone sends the content straight to that service instead (section 3). Sparkshelf has no third-party analytics SDK, no crash-reporting service and no advertising, and we do not sell your data.</div>
+<div class="box"><strong>In short.</strong> Sparkshelf keeps your reading library on your phone. If you choose to sign in, a copy of your library details is stored in your private cloud account so it can sync between your devices. Article text is sent to our server only when you use the optional built-in AI (summaries, the AI tools and Sparky) or the optional built-in voice, which are part of Premium (section 3), or when you are a Premium reader and switch on <em>Article text</em> to keep the text of your articles in your account (section 2). It is never uploaded for sync otherwise. If you use a key of your own for an AI service, your phone sends the content straight to that service instead (section 3). Sparkshelf has no third-party analytics SDK, no crash-reporting service and no advertising, and we do not sell your data.</div>
 
 <h2 id="on-device">1. What stays on your phone</h2>
 <ul>
-<li>The articles you save (link, title, the downloaded article text and pictures for offline reading), your tags, favourites, archive and read marks, reading progress, the passages you highlight and any notes you write on them, and the AI summaries you generate.</li>
+<li>The articles you save (link, title, the downloaded article text and pictures for offline reading; a copy of the text and links is also kept in your account only if you switch on <em>Article text</em>, section 2), your tags, favourites, archive and read marks, reading progress, the passages you highlight and any notes you write on them, and the AI summaries you generate.</li>
 <li>Your settings (appearance, reminders, reading and voice options, app lock choice).</li>
 <li>Each account you sign in with, and use without an account, has its own library on the phone. One never opens or syncs into another; signing in with a different account opens that account's library.</li>
 <li>Your choices in the first-run setup: what brings you to Sparkshelf (up to two choices, which you can skip), your interests, daily goal and reminder times, and, if you gave them in an earlier version of the setup, your answers to its reading questions (which answer you chose for each question, and the day). A reader who is not signed in keeps these on the phone only.</li>
@@ -24,6 +24,7 @@
 <p>When you are signed in, the following is stored in <strong>Cloud Firestore (Google Cloud)</strong>, in a space only your account can read and write:</p>
 <ul>
 <li>the links and titles of your saved articles, their tags, favourite/archive/read marks and reading progress;</li>
+<li><strong>only if you are a Premium reader and switch on <em>Article text</em></strong> (Settings → Account → What to sync, off by default, with a notice first): the text and links of the articles you save, without pictures, kept in a separate area of your account as one copy per article. The same applies to a copy you save from the browser extension. Turning the switch off, deleting an article or deleting your account removes the copies; they stay readable until then even if Premium ends;</li>
 <li>your highlights and notes (the highlighted passage, its colour and your note), including those on imported PDF and EPUB files (the files themselves are never uploaded);</li>
 <li>your AI summaries, and the AI skills you wrote yourself (each one's name, description and instructions, and when you last changed it), with a note of the ones you deleted, kept for 90 days so your other phones remove them too;</li>
 <li>your Sparky chats, and your reading and listening minutes per day (so your streak follows you between phones);</li>
@@ -34,7 +35,7 @@
 <li><strong>only if you switch on API key sync</strong> (Settings → Account → What to sync, off by default): your own API keys, first encrypted on your phone with a sync passphrase that you choose; only that encrypted data is stored, and we and Google cannot read it or recover the passphrase for you.</li>
 </ul>
 <p>You can switch each kind off at any time, and delete its cloud copy with "Remove from the cloud" in the same place.</p>
-<p><strong>Never uploaded for sync:</strong> article text, downloaded pictures, imported PDF and EPUB files, and your app lock. Your settings are uploaded only if you switch them on. Google processes this data for us as a service provider under its own <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a> and <a href="https://policies.google.com/privacy">Privacy Policy</a>. We use it only to provide sync.</p>
+<p><strong>Never uploaded for sync:</strong> article text (except the copies described above, only if you switch on <em>Article text</em> or save one from the browser extension), downloaded pictures, imported PDF and EPUB files, and your app lock. Your settings are uploaded only if you switch them on. Google processes this data for us as a service provider under its own <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a> and <a href="https://policies.google.com/privacy">Privacy Policy</a>. We use it only to provide sync.</p>
 
 <h2 id="services">3. AI features</h2>
 <p>The AI features (summaries, the AI tools, Sparky and listening with a natural voice) work in two optional ways: with Sparkshelf's own built-in AI and built-in voice, which are part of Premium, or with a key of your own for another AI service (everyone can use their own Google Gemini key; keys for other services and cloud voices need Premium). Both send content only when you use them.</p>
