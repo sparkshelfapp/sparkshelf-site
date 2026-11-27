@@ -1,4 +1,18 @@
 {
+  "24": {
+    "en": [
+      "Visualize (Premium): turn a saved article into an animated explainer you can listen to, in two looks",
+      "Premium readers can switch on Article text to keep the text of saved articles in their account"
+    ],
+    "fr": [
+      "Visualize (Premium) : transformez un article enregistré en explication animée à écouter, en deux styles",
+      "Les lecteurs Premium peuvent activer Texte des articles pour garder le texte des articles enregistrés dans leur compte"
+    ],
+    "ar": [
+      "Visualize (Premium): حوّل مقالًا محفوظًا إلى شرح متحرك يمكنك الاستماع إليه، بنمطين",
+      "يمكن لمشتركي Premium تفعيل «نص المقالات» لحفظ نص المقالات المحفوظة في حسابهم"
+    ]
+  },
   "23": {
     "en": [
       "A simpler Premium page with one clear feature list",
